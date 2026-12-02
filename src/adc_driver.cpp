@@ -173,7 +173,7 @@ TADCDriver::TADCDriver(const WBMQTT::PDeviceDriver& mqttDriver,
     Active = true;
     Worker = WBMQTT::MakeThread(
         "ADC worker",
-        {[=] { AdcWorker(&Active, Device, MqttDriver, readers, controlOrder, InfoLogger, ErrorLogger); }});
+        {[=, this] { AdcWorker(&Active, Device, MqttDriver, readers, controlOrder, InfoLogger, ErrorLogger); }});
 }
 
 void TADCDriver::Stop()
