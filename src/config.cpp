@@ -282,6 +282,12 @@ void MakeSchemaForConfed(const string& systemConfigsDir, const string& schemaFil
         notNode.append(id);
         sysIdsNode.append(id);
     }
+    StreamWriterBuilder builder;
+    builder["commentStyle"] = "None";
+    builder["indentation"] = "  ";
+    builder["precision"] = 15;
+    builder["emitUTF8"] = true;
+    builder["enableYAMLCompatibility"] = true;
     ofstream f(schemaForConfedFile);
-    MakeWriter("    ", "None")->write(schema, &f);
+    unique_ptr<StreamWriter>(builder.newStreamWriter())->write(schema, &f);
 }
