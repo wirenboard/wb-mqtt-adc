@@ -12,7 +12,7 @@ RestartSteps=3
 RestartMaxDelaySec=3
 User=root
 ExecStart=/usr/bin/wb-mqtt-adc
-ExecStartPre=/usr/lib/wb-mqtt-adc/generate-system-config.sh
+ExecStartPre=/usr/lib/wb-mqtt-adc/generate-system-config.py
 ExecStartPre=/usr/bin/wb-mqtt-adc -g
 
 [Install]
