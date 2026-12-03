@@ -1,3 +1,4 @@
+__pycache__/
 build
 *.deb
 */debian/files
@@ -10,9 +11,7 @@ build
 *.debhelper
 *.buildinfo
 debian/*.substvars
-wb-homa-adc/debian/wb-homa-adc/
 .d
-debian/wb-homa-adc
 debian/wb-mqtt-adc
 debian/tmp
 debian/files
