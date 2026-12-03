@@ -1,6 +1,7 @@
 wb-mqtt-adc (2.9.5) stable; urgency=medium
 
-  * Speed up system config generation at service start
+  * Speed up system config generation at service start:
+    rewrite generate-system-config from shell to Python
 
  -- Nikolay Korotkiy <nikolay.korotkiy@wirenboard.com>  Thu, 03 Dec 2026 00:45:46 +0400
 
